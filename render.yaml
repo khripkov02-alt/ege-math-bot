@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: ege-math-bot
-    runtime: python
-    buildCommand: pip install -r requirements.txt
-    startCommand: python -m bot
-    envVars:
-      - key: PYTHON_VERSION
-        value: 3.12.4
